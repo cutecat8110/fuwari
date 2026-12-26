@@ -18,18 +18,32 @@
 <div class="binding" aria-hidden="true"></div><div class="tape" aria-hidden="true"></div>
 <div class="inside">
 <div class="ribbon" aria-hidden="true">♡</div>
+<div class="frontispiece">
 <header>
 <div class="wordmark" lang="en">Fuwari</div>
 <h1>我的私人手札</h1>
 </header>
+<div class="cameo">
+<svg class="cameo-border" viewBox="0 0 316 190" aria-hidden="true" fill="none">
+<ellipse cx="158" cy="96" rx="115" ry="74" stroke="#f7d0cd" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 13" />
+<ellipse cx="158" cy="96" rx="115" ry="74" stroke="#fffbf4" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 13" fill="#fffbf4"/>
+<ellipse cx="158" cy="96" rx="112" ry="71" stroke="#dc9ba6" stroke-width="1.1" stroke-dasharray="3 3"/>
+<ellipse cx="158" cy="96" rx="106" ry="65" stroke="#cae5ef" stroke-width="1.4" fill="#e8f5fa"/>
+<path d="M73 128Q78 115 100 118Q113 98 141 117Q187 96 191 119Q216 97 243 132Q158 185 73 128Z" fill="#fffdfa"/>
+<path d="m36 135 3 10 10 3-10 3-3 10-3-10-10-3 10-3ZM284 49l3 9 9 3-9 3-3 9-3-9-9-3 9-3Z" stroke="#ca8a48" fill="#ffe5a8" stroke-linejoin="round" stroke-width="1.5"/>
+<path transform="translate(-21 -11)" d="M50 30Q40 15 36 28Q36 34 51 40Q65 26 56 24Q51 23 50 30ZM307 168Q300 157 296 163Q292 169 306 175Q320 168 317 163Q313 158 307 168Z" stroke="#c76483" fill="#ffced8" stroke-width="1.6"/>
+<path d="M48 145l5-5M14 31l-5 2M293 46l4-5M297 166l5 3" stroke="#7da6c2" stroke-linecap="round" stroke-width="2.2"/>
+</svg>
 <img class="mascot" data-sticker="cover" src="./public/cinnamon/cover.png" width="867" height="529" fetchpriority="high" alt="戴小皇冠、繫著藍緞帶的大耳狗喜拿">
+</div>
+</div>
 <form id="unlock" autocomplete="off" novalidate>
-<label for="pin">輸入四位數密碼</label>
+<label for="pin"><svg viewBox="0 0 20 22" width="15" height="17" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"><rect x="2" y="9" width="16" height="12" rx="3" fill="#fbe2e9"/><path d="M5 9V6a5 5 0 0 1 10 0v3M10 14v3" stroke-linecap="round"/></svg>輸入四位數密碼</label>
 <div class="digits">
 <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
 <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="4" pattern="[0-9]{4}" required aria-describedby="message" enterkeyhint="go">
 </div>
-<button class="primary" type="submit">翻開手札 <span aria-hidden="true">⟶</span></button>
+<button class="primary" type="submit">翻開手札 <svg viewBox="0 0 30 18" aria-hidden="true" width="28" height="17" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10Q14 8 27 9M19 2L27 9L19 16"/></svg></button>
 <p role="status" id="message" aria-live="polite"></p>
 <noscript>請開啟 JavaScript 再翻開手札。</noscript>
 </form>
