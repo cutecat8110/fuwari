@@ -21,7 +21,8 @@ svg,img{display:block;flex-shrink:0}
 .ribbon{position:absolute;right:8%;top:-2px;line-height:1;width:37px;color:#814359;background:#f6bcca;padding:15px 0 23px;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);font:20px/1 Georgia;text-align:center}
 .wordmark{display:inline-block;position:relative;font:italic 700 4.5rem/.95 var(--latin);letter-spacing:-.067em;color:var(--berry);transform:rotate(-5deg);padding-right:.08em}
 .wordmark:after{content:"";background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 142 12'%3E%3Cpath d='M3 7Q65 0 123 7M48 10Q80 6 103 10M132 10C119 2 133 -2 133 5C137 -2 145 3 132 10Z' stroke='%23dc8da4' stroke-width='1.9' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/100% no-repeat;position:absolute;top:93%;height:.38em;left:0;width:100%}
-.mascot{height:auto;filter:drop-shadow(2px 4px 0 #88564b14);transform:rotate(3deg)}
+[data-sticker]{object-fit:contain;object-position:center;pointer-events:none}
+.mascot{height:auto;aspect-ratio:360/232;filter:drop-shadow(1px 3px 1px #88564b12)}
 .motto{color:#8b4e62;letter-spacing:.14em;font:normal .92rem/1.6 var(--hand);text-align:center}
 .primary{display:flex;align-items:center;justify-content:center;gap:1em;margin:auto;border-radius:12px;background:var(--berry);color:#fff8ed;box-shadow:0 3px 0 #712a42,0 6px 10px #9e537629;min-height:48px;padding:.52em 1.45em;font-weight:600;letter-spacing:.12em;transition:transform .16s,background .16s}
 .primary:hover{background:#7c304b;transform:translateY(-1px)}
