@@ -1,29 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 172" fill="none" stroke="#477da2" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round">
-<title>大耳狗喜拿 Cinnamoroll 與粉紅色運動手札</title>
-<ellipse cx="114" cy="150" rx="77" ry="11" fill="#b3dbea" opacity=".32" stroke="none"/>
-<path d="M51 70Q40 18 87 16Q105 -3 134 14Q169 4 182 45Q203 120 128 135Q36 135 51 70Z" fill="#dff2fa" stroke="none"/>
-<g stroke-width="2">
-<path d="M41 22l3 10 10 4-10 4-3 10-4-10-10-4 10-4ZM188 95l3 8 7 3-7 3-3 9-3-9-8-3 8-3Z" fill="#ffe299" stroke="#d4a054"/>
-<path d="M174 20c-4-12-23-5-12 7 4 5 10 7 16 8 5-6 12-14 7-19-4-4-10-1-11 4Z" fill="#ffb5c9" stroke="#cf7a9d"/>
-<path d="M74 14l3 6m-13 2 6 4M197 55l5-4" stroke="#da95ac" stroke-width="3"/>
-</g>
-<g transform="rotate(-6 113 85)">
-<path fill="white" d="M138 108c15-22 43-9 37 10-5 17-26 18-30 5-3-11 10-17 14-9 2 4-2 7-5 5"/>
-<path fill="#fff" d="M86 84Q66 93 70 121Q58 140 80 145L143 146Q166 141 153 121Q153 91 134 86Z"/>
-<path fill="white" d="M67 51C52 44 41 54 27 62C18 67 3 64 4 79C5 94 23 103 39 96C50 91 61 76 67 70M153 51C171 41 183 53 195 60C205 66 221 61 220 77C219 92 200 102 184 93Q169 85 154 69"/>
-<path fill="#ecf8ff" stroke="none" d="M7 82Q24 103 55 73Q24 111 7 82M217 80Q199 98 170 73Q202 109 217 80"/>
-<path fill="#fff" d="M57 53C64 33 89 28 110 28C135 28 153 31 165 49C177 66 178 84 164 92C151 100 131 99 114 99C93 100 71 100 60 94C44 86 46 67 57 53Z"/>
-<path fill="#effaff" stroke="none" d="M51 81Q65 97 111 94Q158 98 172 78Q171 99 113 97Q53 100 51 81"/>
-<g fill="#437fae" stroke="none"><ellipse cx="79" cy="69" rx="4.4" ry="6.6"/><ellipse cx="144" cy="69" rx="4.4" ry="6.6"/></g>
-<g fill="#ffaaba" stroke="none"><ellipse cx="66" cy="79" rx="10" ry="6.4"/><ellipse cx="157" cy="79" rx="10" ry="6.4"/></g>
-<path d="M102 79C100 85 109 86 112 80C114 86 124 85 122 79" stroke="#437fae" stroke-width="2.6"/>
-<path fill="#d5efff" d="M91 101l19 7q-1-6 6-5l15-5-2 11 4 7-18-3-20 5 1-9Z"/>
-<circle cx="112" cy="109" r="5" fill="#ffedab" stroke-width="2"/>
-</g>
-<g transform="rotate(4 108 137)">
-<path fill="#ffbbce" stroke="#b97490" d="M53 109L111 122 169 110 174 148 111 164 46 149Z"/>
-<path fill="#fffdf4" stroke="#b97490" d="M55 107Q83 105 111 119Q138 103 167 107L170 142Q143 142 112 157Q85 143 50 142Z"/>
-<path d="M111 119l1 38M66 128q16 0 32 8m-31-1 29 8m31-12 23-8m-23 15 25-8" stroke="#e3b5b6" stroke-width="1.8"/>
-<path fill="#b7e6f7" d="M136 144l12-4 2 18-7-4-6 7Z" stroke-width="1.7"/>
-<path fill="#fff" d="M68 101C55 99 49 112 58 118C62 121 80 122 81 112Q81 106 75 104M150 98Q169 96 169 108Q168 117 156 117Q142 118 143 108Q143 105 147 102"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="232" viewBox="0 0 360 232" fill="#fff" stroke="#5591c4" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+  <title>大耳狗喜拿與小小的愛心蝴蝶結</title>
+  <defs>
+    <path id="twinkle" d="M0-14Q2-2 12 0 2 2 0 14-2 2-12 0-2-2 0-14Z" fill="#ffea91" stroke="#edad60" stroke-width="2.2"/>
+    <path id="heart" d="M0 10C-23-3-7-15 0-6 7-15 23-3 0 10Z" fill="#ffb8d2" stroke="#ea86ae" stroke-width="2.2"/>
+    <g id="eye" stroke="none">
+      <ellipse rx="7" ry="10.1" fill="#3995d3"/>
+      <ellipse cy="5" rx="4.8" ry="3.8" fill="#60b2e9"/>
+      <circle cx="-2" cy="-4.5" r="2.25"/>
+    </g>
+    <g id="cheek" stroke="none">
+      <ellipse rx="15.8" ry="9.4" fill="#ffb5cc"/>
+      <path d="M-7-2l-2 4m9-5-3 6" fill="none" stroke="#ffe5eb" stroke-width="2.4"/>
+    </g>
+  </defs>
+  <ellipse cx="185" cy="206" rx="112" ry="12" stroke="none" fill="#9dcff2" opacity=".26"/>
+  <use href="#twinkle" transform="translate(65 46) scale(1.1)"/>
+  <use href="#twinkle" transform="translate(43 68) scale(.53)"/>
+  <use href="#heart" transform="translate(286 35) rotate(15) scale(1.36)"/>
+  <use href="#heart" transform="translate(311 56) rotate(27) scale(.62)"/>
+  <use href="#heart" transform="translate(77 184) rotate(-12) scale(.9)"/>
+  <use href="#twinkle" transform="translate(303 180) scale(.92)"/>
+  <g stroke="none" fill="#8ecbfa"><circle cx="85" cy="26" r="3.5"/><circle cx="270" cy="55" r="3"/><circle cx="93" cy="202" r="3"/></g>
+  <path d="M211 162C231 126 278 134 280 166 283 196 254 204 237 192 221 182 229 156 246 156 262 156 266 174 255 178 248 181 243 176 246 172"/>
+  <path d="M246 194Q273 195 278 165C280 186 263 200 246 194Z" stroke="none" fill="#dfF4ff"/>
+  <path d="M146 124C122 134 115 155 128 173 119 198 143 208 177 208 211 208 236 196 229 172 246 154 225 129 206 123Z"/>
+  <path d="M136 183Q178 214 224 182Q223 206 178 206T136 183Z" fill="#e1f5ff" stroke="none"/>
+  <g transform="rotate(-9 140 189)">
+    <ellipse cx="139" cy="191" rx="21" ry="23"/>
+    <path d="M121 189Q131 213 158 195Q154 212 139 212 121 211 121 189Z" stroke="none" fill="#e5f6ff"/>
+  </g>
+  <g transform="rotate(14 215 190)">
+    <ellipse cx="215" cy="191" rx="21" ry="23"/>
+    <path d="M197 194Q217 213 234 189Q233 212 215 212 201 211 197 194Z" stroke="none" fill="#e5f6ff"/>
+  </g>
+  <g transform="rotate(-7 180 99)">
+    <path id="ear" d="M121 49C97 45 83 53 60 77 45 93 34 99 20 103 2 108 5 130 18 140 45 162 92 140 104 100Z"/>
+    <path d="M11 119C22 149 72 142 97 107 85 137 42 158 19 138Q10 131 11 119Z" stroke="none" fill="#e4f7ff"/>
+    <path d="M235 49C264 42 284 57 307 79 320 91 331 95 341 98 358 103 354 124 341 136 309 163 263 137 251 102Z"/>
+    <path d="M265 119C300 151 339 141 350 111 351 141 307 166 265 119Z" stroke="none" fill="#e4f7ff"/>
+    <path d="M89 99C85 89 89 61 114 43 131 30 155 25 180 25 215 25 238 29 257 52 269 66 273 81 271 96 279 114 268 128 248 134 232 140 201 141 179 141 154 141 127 140 110 134 92 128 81 115 89 99Z"/>
+    <path stroke="none" fill="#eaf8ff" d="M89 105C95 128 144 132 180 132 215 132 264 128 271 105 275 132 233 139 179 139 125 139 85 132 89 105Z"/>
+    <use href="#eye" x="130" y="90"/>
+    <use href="#eye" x="230" y="90"/>
+    <use href="#cheek" x="112" y="106"/>
+    <use href="#cheek" x="248" y="106"/>
+    <path d="M164 104C162 114 176 115 180 105 184 115 198 114 196 104" fill="none" stroke="#3995d3" stroke-width="3.9"/>
+  </g>
+  <g stroke-width="2.7" stroke="#61a4d5" transform="rotate(-4 180 151)">
+    <path d="M173 155 159 178 171 176 176 183 182 157 192 181 196 174 207 176 190 152Z" fill="#a8dcff"/>
+    <path d="M178 149Q150 128 149 143L148 160Q149 168 177 155L184 155Q211 168 212 158L211 141Q210 130 183 148Z" fill="#bde9ff"/>
+    <path d="M160 148 172 152 159 155M200 147 188 151 201 154" fill="none" stroke="#77c1f0"/>
+    <use href="#heart" transform="translate(180 151) scale(.88)"/>
+  </g>
+  <path d="M125 171C107 163 107 140 123 136 138 132 146 146 141 157"/>
+  <path d="M218 158C212 145 221 133 234 136 251 139 250 163 231 172"/>
+</svg>

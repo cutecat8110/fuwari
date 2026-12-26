@@ -30,7 +30,7 @@ svg,img{display:block;flex-shrink:0}
 .cover{width:min(100%,430px);text-align:center;transform:rotate(-.6deg)}
 .cover .inside{padding:48px 27px 25px 47px}
 .cover h1{margin-top:22px;letter-spacing:.22em;font-size:1.22rem}
-.cover .mascot{width:min(62%,207px);margin:14px auto 8px}
+.cover .mascot{width:min(86%,298px);margin:10px auto 9px}
 .cover form{width:min(100%,285px);margin:0 auto;border-top:1px dashed var(--seam);padding-top:20px}
 .cover label{font-size:.94rem;letter-spacing:.1em}
 .digits{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:90%;margin:12px auto 20px;border-radius:10px}
@@ -50,5 +50,5 @@ svg,img{display:block;flex-shrink:0}
 .cover .wordmark{font-size:clamp(2.9rem,14vw,4rem)}
 .ribbon{width:27px;padding:12px 0 18px;font-size:16px}
 }
-@media(max-height:700px){.cover .mascot{width:145px}.cover .inside{padding-top:30px}.locked{padding-block:25px}}
+@media(max-height:700px){.cover .mascot{width:190px}.cover .inside{padding-top:30px}.locked{padding-block:25px}}
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
