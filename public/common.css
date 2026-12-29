@@ -98,3 +98,4 @@ svg,img{display:block;flex-shrink:0}
  .cover .primary{min-height:44px;font-size:.94rem}
 }
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@font-face{font-family:CoverWen;src:url(./fonts/cover-kai.woff2) format("woff2");font-display:swap}@font-face{font-family:CoverSans;src:url(./fonts/cover-sans.woff2) format("woff2");font-display:swap;font-weight:100 900}html body.locked{--hand:CoverWen,"Kaiti TC","DFKai-SB",serif;font-family:CoverSans,"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
